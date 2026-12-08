@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Junior Mukiza</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Junior Mukiza | Data Analytics &amp; Technology Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Syne:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@300;400&amp;display=swap" rel="stylesheet"/>
 <style>
 :root {
   --void: #03040a;
@@ -678,426 +679,325 @@ footer {
   .contact-left-card { padding: 28px 20px; }
   .contact-headline { font-size: 36px; }
 }
+
+/* Readability and accessible navigation */
+:root { --text-dim: rgba(247,244,239,.76); --text-ghost: rgba(247,244,239,.65); }
+body { cursor: auto; }
+#cur-dot, #cur-ring { display:none; }
+.nav-links a,.nav-contact-btn,.chip,.proj-pill,.role-pill,.stack-title,.proj-tag,.cert-status-pill,.cert-issuer,.sec-label,.info-key { font-size:12px; letter-spacing:1px; }
+.info-val { font-size:14px; }
+a:focus-visible,button:focus-visible { outline:2px solid var(--glow-gold); outline-offset:4px; }
+section { scroll-margin-top:100px; }
+.contact-shell { grid-template-columns:1fr; }
+.reveal { opacity:1; transform:none; }
+@media(max-width:640px){ .hero-name {font-size:clamp(48px,13vw,72px);} .info-key{font-size:11px;} .info-val{font-size:12px;} .role-pill{font-size:11px;} }
+@media(prefers-reduced-motion:reduce){ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;} }
 </style>
-</head>
+<meta content="Computer Science graduate in Cape Town. Explore data analytics projects, statistical analysis and software development work by Junior Mukiza." name="description"/></head>
 <body>
 
-<div id="cur-dot"></div>
-<div id="cur-ring"></div>
-<div id="ambient">
-  <div class="orb orb1"></div>
-  <div class="orb orb2"></div>
-  <div class="orb orb3"></div>
-</div>
 
+<div id="ambient">
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+</div>
 <!-- NAV -->
 <nav id="nav">
-  <a href="#hero" class="nav-logo">J<em>.</em>Mukiza</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#projects">Work</a></li>
-    <li><a href="#certifications">Certs</a></li>
-    <li><a href="#modelling">Modelling</a></li>
-  </ul>
-  <a href="#contact" class="nav-contact-btn">Let's Talk</a>
+<a class="nav-logo" href="#hero">J<em>.</em>Mukiza</a>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Work</a></li>
+<li><a href="#certifications">Certs</a></li>
+<li><a href="#modelling">Modelling</a></li>
+</ul>
+<a class="nav-contact-btn" href="#contact">Let's Talk</a>
 </nav>
-
 <!-- HERO -->
 <section id="hero">
-  <p class="hero-eyebrow">Cape Town, South Africa</p>
-  <h1 class="hero-name">
-    <span class="firstname">Junior</span>
-    <span class="surname">Mukiza</span>
-  </h1>
-  <div class="hero-roles">
-    <span class="role-pill">Data Analyst</span>
-    <span class="role-pill">Software Developer</span>
-    <span class="role-pill"> Model</span>
-    <span class="role-pill">CS Graduate</span>
-  </div>
-  <div class="hero-scroll">
-    <span>Scroll</span>
-    <div class="scroll-track"></div>
-  </div>
+<p class="hero-eyebrow">Cape Town, South Africa</p>
+<h1 class="hero-name">
+<span class="firstname">Junior</span>
+<span class="surname">Mukiza</span>
+</h1>
+<div class="hero-roles">
+<span class="role-pill">Junior Data Analyst</span>
+<span class="role-pill">Software Developer</span>
+<span class="role-pill">Model</span>
+<span class="role-pill">CS Graduate</span>
+</div>
+<a href="#projects" style="color:var(--glow-gold);font-size:14px;display:inline-block;margin-top:20px">View projects ↓</a><div class="hero-scroll">
+<span>Scroll</span>
+<div class="scroll-track"></div>
+</div>
 </section>
-
 <!-- ABOUT -->
 <section id="about">
-  <div class="section-wrap">
-    <div class="sec-label" data-num="01 —">About <div class="sec-rule"></div></div>
-    <h2 class="sec-title">Building at the <em>intersection</em></h2>
-    <div class="about-grid">
-      <div class="glass-card about-text-block reveal">
-        <p>I'm a <strong>Computer Science graduate</strong> from the University of the Western Cape with a sharp eye for data and a hand on background in software development.</p>
-        <p>My work spans <strong>data analytics</strong>, <strong>mobile application development</strong>, and <strong>cloud infrastructure</strong> shaped by real world projects and a commitment to clean, purposeful code.</p>
-        <p>Alongside tech, I work as a <strong> model</strong> a discipline that has sharpened my precision, presence, and ability to deliver under pressure. Both worlds inform each other.</p>
-      </div>
-      <div>
-        <div class="glass-card about-stack-card reveal reveal-delay-1">
-          <div class="stack-title"> Technical Stack</div>
-          <div class="skill-chips">
-            <span class="chip">Python</span>
-            <span class="chip">Java</span>
-            <span class="chip">Kotlin</span>
-            <span class="chip">SQL</span>
-            <span class="chip">SAS</span>
-            <span class="chip">R</span>
-            <span class="chip">Power BI</span>
-            <span class="chip">Excel</span>
-            <span class="chip">Android</span>
-            <span class="chip">AWS</span>
-            <span class="chip">MySQL</span>
-            <span class="chip">Git</span>
-            <span class="chip">REST APIs</span>
-            <span class="chip">Agile</span>
-            <span class="chip">AI & ML</span>
-          </div>
-        </div>
-        <div class="about-stat-row reveal reveal-delay-2">
-          <div class="about-stat">
-            <div class="about-stat-num">BSc</div>
-            <div class="about-stat-label">Comp. Science</div>
-          </div>
-          <div class="about-stat">
-            <div class="about-stat-num">3+</div>
-            <div class="about-stat-label">Projects</div>
-          </div>
-          <div class="about-stat">
-            <div class="about-stat-num">2+</div>
-            <div class="about-stat-label">Certs</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-wrap">
+<div class="sec-label" data-num="01 —">About <div class="sec-rule"></div></div>
+<h2 class="sec-title">Building at the <em>intersection</em></h2>
+<div class="about-grid">
+<div class="glass-card about-text-block reveal">
+<p>I'm a <strong>Computer Science graduate</strong> from the University of the Western Cape with an interest in data analytics and a background in academic software development projects.</p>
+<p>My projects involve <strong>data cleaning, statistical analysis and visualisation</strong>, as well as mobile application development. I am currently developing my SQL and Power BI skills.</p>
+<p>Alongside tech, I work as a <strong>model</strong>, a discipline that has sharpened my precision, presence, and ability to deliver under pressure. Both worlds inform each other.</p>
+</div>
+<div>
+<div class="glass-card about-stack-card reveal reveal-delay-1">
+<div class="stack-title">Technical Skills</div>
+<div class="skill-chips">
+<span class="chip">Python</span>
+<span class="chip">Java</span>
+<span class="chip">Kotlin</span>
+<span class="chip">SAS</span>
+<span class="chip">R</span>
+<span class="chip">Excel</span>
+<span class="chip">Android</span>
+<span class="chip">Git</span>
+<span class="chip">pandas</span>
+<span class="chip">Matplotlib</span>
+<span class="chip">Seaborn</span>
+</div>
+<div class="stack-title" style="margin-top:28px">Currently Learning</div>
+<div class="skill-chips"><span class="chip">SQL</span><span class="chip">Power BI</span></div>
+</div>
+<div class="about-stat-row reveal reveal-delay-2">
+<div class="about-stat">
+<div class="about-stat-num">BSc</div>
+<div class="about-stat-label">Comp. Science</div>
+</div>
+<div class="about-stat">
+<div class="about-stat-num">3+</div>
+<div class="about-stat-label">Projects</div>
+</div>
+<div class="about-stat">
+<div class="about-stat-num">UWC</div>
+<div class="about-stat-label">University</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- PROJECTS -->
 <section id="projects">
-  <div class="section-wrap">
-    <div class="sec-label" data-num="02 —">
+<div class="section-wrap">
+<div class="sec-label" data-num="02 —">
       Selected Work <div class="sec-rule"></div>
-    </div>
+</div>
+<h2 class="sec-title">Projects &amp; <em>Case Studies</em></h2>
+<div class="projects-list">
+<!-- PROJECT 1 -->
 
-    <h2 class="sec-title">Projects & <em>Case Studies</em></h2>
+<!-- PROJECT 2 -->
 
-    <div class="projects-list">
+<!-- PROJECT 3 -->
 
-      <!-- PROJECT 1 -->
-      <a href="https://docs.google.com/document/d/1mfEQSDZarKPH2uvkuc2zO7pIvb6rhrTY/edit?usp=sharing&ouid=100132176632338838435&rtpof=true&sd=true"
-         target="_blank"
-         class="project-row glass-card reveal">
-
-        <div class="proj-num">01</div>
-
-        <div class="proj-info">
-          <div class="proj-tag">Mobile Development</div>
-
-          <div class="proj-name">Hydration Tracker App</div>
-
-          <div class="proj-desc">
-            Gamified Android application where users nurture a virtual pet
-            by logging daily water intake. Features structured data
-            management, calendar notifications, and progress dashboards.
+<a class="project-row glass-card reveal" href="https://github.com/Juniorxmukiza/Liverpool-project" rel="noopener noreferrer" target="_blank">
+<div class="proj-num">01</div>
+<div class="proj-info">
+<div class="proj-tag">
+            Data Analytics
           </div>
-
-          <div class="proj-stack-pills">
-            <span class="proj-pill">Kotlin</span>
-            <span class="proj-pill">XML</span>
-            <span class="proj-pill">Android Studio</span>
-            <span class="proj-pill">SQLite</span>
-          </div>
-        </div>
-
-        <div class="proj-arrow">↗</div>
-      </a>
-
-      <!-- PROJECT 2 -->
-      <a href="https://docs.google.com/document/d/1sxXofrmgOk_FldTsowJ8GzTCYavZPJHg/edit?usp=sharing"
-         target="_blank"
-         class="project-row glass-card reveal reveal-delay-1">
-
-        <div class="proj-num">02</div>
-
-        <div class="proj-info">
-          <div class="proj-tag">Data Analytics</div>
-
-          <div class="proj-name">Liver Health Case Study</div>
-
-          <div class="proj-desc">
-            Multi-tool analytical pipeline processing blood test datasets
-            to identify diagnostic patterns in liver damage.
-            Cross-validated findings using Python, SAS, and R
-            with statistical modelling.
-          </div>
-
-          <div class="proj-stack-pills">
-            <span class="proj-pill">Python</span>
-            <span class="proj-pill">Pandas</span>
-            <span class="proj-pill">SAS</span>
-            <span class="proj-pill">R</span>
-            <span class="proj-pill">Excel</span>
-          </div>
-        </div>
-
-        <div class="proj-arrow">↗</div>
-      </a>
-
-      <!-- PROJECT 3 -->
-      <a href="https://github.com/Juniorxmukiza"
-         target="_blank"
-         class="project-row glass-card reveal reveal-delay-2">
-
-        <div class="proj-num">03</div>
-
-        <div class="proj-info">
-          <div class="proj-tag" style="color: var(--glow-violet)">
-            In Development
-          </div>
-
-          <div class="proj-name">
-            Liverpool FC — Season Analysis
-          </div>
-
-          <div class="proj-desc">
+<div class="proj-name">Liverpool FC Analysis (2023/24 vs 2024/25)</div>
+<div class="proj-desc">
             Comparative data analysis of Liverpool FC's
-            2024/25 title-winning season versus 2025/26 title defence.
-            Built with Python and Jupyter; published to GitHub
-            as a portfolio showcase.
+            2023/24 and 2024/25 Premier League seasons using Python and Jupyter. Compared points, goals and home and away results. Away win rate increased from 47% to 58%.
           </div>
-
-          <div class="proj-stack-pills">
-            <span class="proj-pill">Python</span>
-            <span class="proj-pill">Jupyter</span>
-            <span class="proj-pill">Pandas</span>
-            <span class="proj-pill">Matplotlib</span>
+<div class="proj-stack-pills">
+<span class="proj-pill">Python</span>
+<span class="proj-pill">Jupyter</span>
+<span class="proj-pill">Pandas</span>
+<span class="proj-pill">Matplotlib</span>
+</div>
+</div>
+<div class="proj-arrow">↗</div>
+</a><a class="project-row glass-card reveal" href="https://docs.google.com/document/d/1sxXofrmgOk_FldTsowJ8GzTCYavZPJHg/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<div class="proj-num">02</div>
+<div class="proj-info">
+<div class="proj-tag">Data Analytics</div>
+<div class="proj-name">Liver Health Case Study</div>
+<div class="proj-desc">
+            Analysed 276 patient records across five blood tests using SAS to investigate predictors of excessive alcohol consumption. GGT and MCV were the strongest predictors. The regression explained approximately 22% of variation (R² = 0.22), highlighting the model’s limitations.
           </div>
-        </div>
+<div class="proj-stack-pills">
+<span class="proj-pill">SAS</span>
+</div>
+</div>
+<div class="proj-arrow">↗</div>
+</a><a class="project-row glass-card reveal" href="https://docs.google.com/document/d/1mfEQSDZarKPH2uvkuc2zO7pIvb6rhrTY/edit?usp=sharing&amp;ouid=100132176632338838435&amp;rtpof=true&amp;sd=true" rel="noopener noreferrer" target="_blank">
+<div class="proj-num">03</div>
+<div class="proj-info">
+<div class="proj-tag">Mobile Development</div>
+<div class="proj-name">Hydration Tracker App</div>
+<div class="proj-desc">University group project: a gamified Android hydration tracker. My contribution focused on calendar and notification functionality.</div>
+<div class="proj-stack-pills">
+<span class="proj-pill">Kotlin</span>
+<span class="proj-pill">XML</span>
+<span class="proj-pill">Android Studio</span>
 
-        <div class="proj-arrow">↗</div>
-      </a>
-
-    </div>
-  </div>
+</div>
+</div>
+<div class="proj-arrow">↗</div>
+</a></div>
+</div>
 </section>
-
 <!-- CERTIFICATIONS -->
 <section id="certifications">
-  <div class="section-wrap">
-    <div class="sec-label" data-num="03 —">Credentials <div class="sec-rule"></div></div>
-    <h2 class="sec-title">Certifications &amp; <em>Qualifications</em></h2>
-    <div class="certs-grid">
-      <div class="glass-card cert-card earned reveal">
-        <div class="cert-glow"></div>
-        <div class="cert-badge">☁️</div>
-        <div class="cert-status-pill"><span class="cert-dot"></span> Earned</div>
-        <div class="cert-issuer">Amazon Web Services</div>
-        <div class="cert-name">AWS Certified Cloud Practitioner</div>
-      </div>
-      <div class="glass-card cert-card pending reveal reveal-delay-1">
-        <div class="cert-glow"></div>
-        <div class="cert-badge">📊</div>
-        <div class="cert-status-pill"><span class="cert-dot"></span> In Progress</div>
-        <div class="cert-issuer">Microsoft</div>
-        <div class="cert-name">PL-300 Power BI Data Analyst Associate</div>
-      </div>
-      <div class="glass-card cert-card pending reveal reveal-delay-2">
-        <div class="cert-glow"></div>
-        <div class="cert-badge">⚡</div>
-        <div class="cert-status-pill"><span class="cert-dot"></span> In progress</div>
-        <div class="cert-issuer">Amazon Web Services</div>
-        <div class="cert-name">Aws Certified AI Practitioner</div>
-      </div>
-    </div>
-    <!-- Education callout -->
-    <div class="glass-card reveal" style="margin-top:16px; padding: 36px 48px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:24px;">
-      <div>
-        <div style="font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--text-ghost); text-transform:uppercase; margin-bottom:8px;">Education</div>
-        <div style="font-family:'Syne',sans-serif; font-size:20px; font-weight:600; color:var(--text);">BSc Computer Science</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:16px; color:var(--text-dim); margin-top:4px;">University of the Western Cape &nbsp;·&nbsp; 2022 – 2025</div>
-      </div>
-      <div style="display:flex; gap:12px; flex-wrap:wrap;">
-        <span class="chip">Software Engineering</span>
-        <span class="chip">Data Structures</span>
-        <span class="chip">Information Systems</span>
-        <span class="chip">Statistics</span>
-      </div>
-    </div>
-  </div>
+<div class="section-wrap">
+<div class="sec-label" data-num="03 —">Credentials <div class="sec-rule"></div></div>
+<h2 class="sec-title">Training &amp; <em>Qualifications</em></h2>
+<div class="certs-grid">
+<div class="glass-card cert-card earned reveal">
+<div class="cert-glow"></div>
+<div class="cert-badge">☁️</div>
+<div class="cert-status-pill"><span class="cert-dot"></span> Training Completed</div>
+<div class="cert-issuer">Amazon Web Services</div>
+<div class="cert-name">AWS Cloud Practitioner Training</div>
+</div>
+<div class="glass-card cert-card pending reveal reveal-delay-1">
+<div class="cert-glow"></div>
+<div class="cert-badge">📊</div>
+<div class="cert-status-pill"><span class="cert-dot"></span> In Progress</div>
+<div class="cert-issuer">Microsoft</div>
+<div class="cert-name">PL-300 Exam Preparation</div>
+</div>
+<div class="glass-card cert-card reveal reveal-delay-2 earned">
+<div class="cert-glow"></div>
+<div class="cert-badge">⚡</div>
+<div class="cert-status-pill"><span class="cert-dot"></span> Training Completed</div>
+<div class="cert-issuer">Amazon Web Services</div>
+<div class="cert-name">AWS AI Practitioner Training</div>
+</div>
+</div>
+<!-- Education callout -->
+<div class="glass-card reveal" style="margin-top:16px; padding: 36px 48px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:24px;">
+<div>
+<div style="font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:3px; color:var(--text-ghost); text-transform:uppercase; margin-bottom:8px;">Education</div>
+<div style="font-family:'Syne',sans-serif; font-size:20px; font-weight:600; color:var(--text);">BSc Computer Science</div>
+<div style="font-family:'Cormorant Garamond',serif; font-size:16px; color:var(--text-dim); margin-top:4px;">University of the Western Cape  ·  2022 – 2025</div>
+</div>
+<div style="display:flex; gap:12px; flex-wrap:wrap;">
+<span class="chip">Software Engineering</span>
+<span class="chip">Data Structures</span>
+<span class="chip">Information Systems</span>
+<span class="chip">Statistics</span>
+</div>
+</div>
+</div>
 </section>
-
 <!-- MODELLING -->
 <section id="modelling">
-  <div class="section-wrap">
-    <div class="sec-label" data-num="04 —">Creative Work <div class="sec-rule"></div></div>
-    <h2 class="sec-title"> <em>Modelling</em></h2>
-    <div class="model-intro-grid">
-      <div class="reveal">
-        <p class="model-text">
-          Alongside my tech career, I work as a <strong> model</strong> based in Cape Town. The discipline has sharpened my precision, my ability to read a room, and my instinct for what makes an impression all of which translate directly into how I approach my work in technology.
+<div class="section-wrap">
+<div class="sec-label" data-num="04 —">Creative Work <div class="sec-rule"></div></div>
+<h2 class="sec-title"> <em>Modelling</em></h2>
+<div class="model-intro-grid">
+<div class="reveal">
+<p class="model-text">
+          Alongside my tech career, I work as a <strong>model</strong> based in Cape Town. The discipline has sharpened my precision, my ability to read a room, and my instinct for what makes an impression all of which translate directly into how I approach my work in technology.
         </p>
-        <br>
-        <p class="model-text">
-                  </p>
-      </div>
-      <div class="credits-list reveal reveal-delay-1">
-        <div class="credit-item">
-          <span class="credit-name">Nataal Media — Mount Nelson</span>
-          <span class="credit-type">Editorial</span>
-        </div>
-        <div class="credit-item">
-          <span class="credit-name">Ashluxe</span>
-          <span class="credit-type">Campaign</span>
-        </div>
-        <div class="credit-item">
-          <span class="credit-name">Adidas </span>
-          <span class="credit-type">Campaign</span>
-        </div>
-        <div class="credit-item" style="border-color:rgba(232,201,122,0.15);">
-          <span class="credit-name" style="color:var(--glow-gold)">Open to bookings</span>
-          <span class="credit-type">Cape Town</span>
-        </div>
-      </div>
-    
-    </div>
-    <div class="gallery-mosaic reveal">
-      <div class="gallery-tile">
-        <img src="photo11.JPG" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Portrait</span></div>
-      
-      </div>
-      <div class="gallery-tile">
-        <img src="photo7.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Portrait</span></div>
-      
-      </div>
-      <div class="gallery-tile">
-        <img src="photo1.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Editorial</span></div>
-      
-      </div>
-      <div class="gallery-tile">
-        <img src="photo6.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Editotrial</span></div>
-     
-
-      </div>
-      <div class="gallery-tile">
-        <img src="photo2.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Campaign</span></div>
-      
-      </div>
-      <div class="gallery-tile">
-        <img src="photo3.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Campaign</span></div>
-      
-      </div>
-      <div class="gallery-tile">
-        <img src="photo4.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Runway</span></div>
-      
-      </div>
-      <div class="gallery-tile">
-        <img src="photo8.jpeg" style="width:100%; height:100%; object-fit:cover;">        <div class="tile-overlay"><span class="tile-label">Runway</span></div>
-      
-      </div>
-
-    </div>
-  </div>
+<br/>
+<p class="model-text">
+</p>
+</div>
+<div class="credits-list reveal reveal-delay-1">
+<div class="credit-item">
+<span class="credit-name">Nataal Media — Mount Nelson</span>
+<span class="credit-type">Editorial</span>
+</div>
+<div class="credit-item">
+<span class="credit-name">Ashluxe</span>
+<span class="credit-type">Campaign</span>
+</div>
+<div class="credit-item">
+<span class="credit-name">Adidas </span>
+<span class="credit-type">Campaign</span>
+</div>
+<div class="credit-item" style="border-color:rgba(232,201,122,0.15);">
+<span class="credit-name" style="color:var(--glow-gold)">Open to bookings</span>
+<span class="credit-type">Cape Town</span>
+</div>
+</div>
+</div>
+<div class="gallery-mosaic reveal">
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Portrait" decoding="async" loading="lazy" src="photo11.JPG" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Portrait</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Portrait" decoding="async" loading="lazy" src="photo7.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Portrait</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Editorial" decoding="async" loading="lazy" src="photo1.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Editorial</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Editorial" decoding="async" loading="lazy" src="photo6.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Editorial</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Campaign" decoding="async" loading="lazy" src="photo2.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Campaign</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Campaign" decoding="async" loading="lazy" src="photo3.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Campaign</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Runway" decoding="async" loading="lazy" src="photo4.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Runway</span></div>
+</div>
+<div class="gallery-tile">
+<img alt="Modelling portfolio: Runway" decoding="async" loading="lazy" src="photo8.jpeg" style="width:100%; height:100%; object-fit:cover;"/> <div class="tile-overlay"><span class="tile-label">Runway</span></div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- CONTACT -->
 <section id="contact">
-  <div class="section-wrap">
-    <div class="sec-label" data-num="05 —">Get In Touch <div class="sec-rule"></div></div>
-    <h2 class="sec-title">Let's <em>Connect</em></h2>
-    <div class="contact-shell">
-      <div class="glass-card contact-left-card reveal">
-        <div class="contact-headline">Open to<br>great <em>work.</em></div>
-        <p class="contact-sub">Available for data analyst roles, software development opportunities, and commercial modelling bookings across Cape Town.</p>
-        <div class="contact-info">
-          <a href="mailto:juniormukiza53@gmail.com?subject=Portfolio Enquiry" class="info-row">
-            <span class="info-key">Email</span>
-            <span class="info-val">juniormukiza53@gmail.com</span>
-            <span class="info-icon">↗</span>
-          </a>
-          <a href="https://www.linkedin.com/in/junior-mukiza-1b67a5256" target="_blank" class="info-row">
-            <span class="info-key">LinkedIn</span>
-            <span class="info-val">junior-mukiza</span>
-            <span class="info-icon">↗</span>
-          </a>
-          <a href="https://github.com/Juniorxmukiza" target="_blank" class="info-row">
-            <span class="info-key">GitHub</span>
-            <span class="info-val"> Juniorxmukiza</span>
-            <span class="info-icon">↗</span>
-           </a>
-          <a href="https://www.instagram.com/juniorxmukiza/" target="_blank" class="info-row">
-            <span class="info-key">Instagram</span>
-            <span class="info-val"> Juniorxmukiza</span>
-            <span class="info-icon">↗</span>
-           </a>
-          <a href="https://www.openmanagement.co.za/mainboard/all/3014544/junior-mukiza" target="_blank" class="info-row">
-            <span class="info-key">Mother Agency</span>
-            <span class="info-val"> Open Model Management</span>
-            <span class="info-icon">↗</span>
-          
-          </a>
-          <div class="info-row">
-            <span class="info-key">Location</span>
-            <span class="info-val">Cape Town, Western Cape</span>
-            <span class="info-icon" style="color:var(--text-ghost)">—</span>
-          </div>
-        </div>
-
-    </div>
-  </div>
+<div class="section-wrap">
+<div class="sec-label" data-num="05 —">Get In Touch <div class="sec-rule"></div></div>
+<h2 class="sec-title">Let's <em>Connect</em></h2>
+<div class="contact-shell">
+<div class="glass-card contact-left-card reveal">
+<div class="contact-headline">Open to<br/>great <em>work.</em></div>
+<p class="contact-sub">Open to junior and graduate opportunities in data analytics, business intelligence, data operations and reporting, as well as software development and modelling enquiries.</p>
+<div class="contact-info">
+<a class="info-row" href="mailto:juniormukiza53@gmail.com?subject=Portfolio Enquiry">
+<span class="info-key">Email</span>
+<span class="info-val">juniormukiza53@gmail.com</span>
+<span class="info-icon">↗</span>
+</a>
+<a class="info-row" href="https://www.linkedin.com/in/junior-mukiza-1b67a5256" rel="noopener noreferrer" target="_blank">
+<span class="info-key">LinkedIn</span>
+<span class="info-val">junior-mukiza</span>
+<span class="info-icon">↗</span>
+</a>
+<a class="info-row" href="https://github.com/Juniorxmukiza" rel="noopener noreferrer" target="_blank">
+<span class="info-key">GitHub</span>
+<span class="info-val"> Juniorxmukiza</span>
+<span class="info-icon">↗</span>
+</a>
+<a class="info-row" href="https://www.instagram.com/juniorxmukiza/" rel="noopener noreferrer" target="_blank">
+<span class="info-key">Instagram</span>
+<span class="info-val"> Juniorxmukiza</span>
+<span class="info-icon">↗</span>
+</a>
+<a class="info-row" href="https://www.openmanagement.co.za/mainboard/all/3014544/junior-mukiza" rel="noopener noreferrer" target="_blank">
+<span class="info-key">Mother Agency</span>
+<span class="info-val"> Open Model Management</span>
+<span class="info-icon">↗</span>
+</a>
+<div class="info-row">
+<span class="info-key">Location</span>
+<span class="info-val">Cape Town, Western Cape</span>
+<span class="info-icon" style="color:var(--text-ghost)">—</span>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- FOOTER -->
 <footer>
-  <div class="foot-logo">J<em>.</em>Mukiza</div>
-  <div class="foot-copy">© 2026 Junior Mukiza</div>
-  <a href="#hero" class="foot-top">Back to top ↑</a>
+<div class="foot-logo">J<em>.</em>Mukiza</div>
+<div class="foot-copy">© 2026 Junior Mukiza</div>
+<a class="foot-top" href="#hero">Back to top ↑</a>
 </footer>
-
-<script>
-// Cursor
-const dot = document.getElementById('cur-dot');
-const ring = document.getElementById('cur-ring');
-let mx=0, my=0, rx=0, ry=0;
-document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
-(function tick() {
-  dot.style.left = mx + 'px'; dot.style.top = my + 'px';
-  rx += (mx-rx)*0.1; ry += (my-ry)*0.1;
-  ring.style.left = rx+'px'; ring.style.top = ry+'px';
-  requestAnimationFrame(tick);
-})();
-document.querySelectorAll('a, button, .project-row, .gallery-tile, .credit-item').forEach(el => {
-  el.addEventListener('mouseenter', () => document.body.classList.add('hovering'));
-  el.addEventListener('mouseleave', () => document.body.classList.remove('hovering'));
-});
-
-// Nav scroll
-window.addEventListener('scroll', () => {
-  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
-});
-
-// Reveal on scroll
-const reveals = document.querySelectorAll('.reveal');
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-  });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-reveals.forEach(el => io.observe(el));
-
-
-
-// Magnetic hover on project rows
-document.querySelectorAll('.project-row').forEach(row => {
-  row.addEventListener('mousemove', e => {
-    const rect = row.getBoundingClientRect();
-    const x = ((e.clientX - rect.left) / rect.width - 0.5) * 8;
-    const y = ((e.clientY - rect.top) / rect.height - 0.5) * 4;
-    row.style.transform = `translateX(${4 + x}px) translateY(${y}px)`;
-  });
-  row.addEventListener('mouseleave', () => {
-    row.style.transform = '';
-  });
-});
-</script>
+<script>window.addEventListener('scroll', () => { document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60); }, {passive:true});</script>
 </body>
 </html>
